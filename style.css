@@ -32,7 +32,7 @@ main {
   padding-top: 24px;
   text-align: center;
 }
-.hero img { width: 320px; max-width: 65vw; height: auto; display: block; }
+.hero img { width: 240px; max-width: 60vw; height: auto; display: block; }
 .hero p { font-size: 18px; font-weight: 500; letter-spacing: -0.01em; }
 
 /* Sections and lists */
